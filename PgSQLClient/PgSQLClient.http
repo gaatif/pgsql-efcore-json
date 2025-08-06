@@ -1,0 +1,6 @@
+@PgSQLClient_HostAddress = http://localhost:5239
+
+GET {{PgSQLClient_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
